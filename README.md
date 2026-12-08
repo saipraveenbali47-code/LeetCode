@@ -251,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0343-integer-break](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0343-integer-break) |
 | [0410-split-array-largest-sum](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0509-fibonacci-number) |
@@ -272,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0342-power-of-four) |
+| [0343-integer-break](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0343-integer-break) |
 | [0367-valid-perfect-square](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
