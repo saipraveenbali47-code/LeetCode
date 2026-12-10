@@ -623,4 +623,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0300-longest-increasing-subsequence) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/saipraveenbali47-code/LeetCode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
