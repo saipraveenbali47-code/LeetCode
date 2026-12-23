@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/saipraveenbali47-code/LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2094-finding-3-digit-even-numbers](https://github.com/saipraveenbali47-code/LeetCode/tree/master/2094-finding-3-digit-even-numbers) |
 | [2248-intersection-of-multiple-arrays](https://github.com/saipraveenbali47-code/LeetCode/tree/master/2248-intersection-of-multiple-arrays) |
+| [2262-total-appeal-of-a-string](https://github.com/saipraveenbali47-code/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/saipraveenbali47-code/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2716-minimize-string-length](https://github.com/saipraveenbali47-code/LeetCode/tree/master/2716-minimize-string-length) |
 | [2784-check-if-array-is-good](https://github.com/saipraveenbali47-code/LeetCode/tree/master/2784-check-if-array-is-good) |
@@ -282,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0877-stone-game) |
+| [2262-total-appeal-of-a-string](https://github.com/saipraveenbali47-code/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 ## Math
 |  |
 | ------- |
@@ -464,6 +466,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2000-reverse-prefix-of-word](https://github.com/saipraveenbali47-code/LeetCode/tree/master/2000-reverse-prefix-of-word) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/saipraveenbali47-code/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/saipraveenbali47-code/LeetCode/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2262-total-appeal-of-a-string](https://github.com/saipraveenbali47-code/LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/saipraveenbali47-code/LeetCode/tree/master/2409-count-days-spent-together) |
 | [2446-determine-if-two-events-have-conflict](https://github.com/saipraveenbali47-code/LeetCode/tree/master/2446-determine-if-two-events-have-conflict) |
 | [2716-minimize-string-length](https://github.com/saipraveenbali47-code/LeetCode/tree/master/2716-minimize-string-length) |
