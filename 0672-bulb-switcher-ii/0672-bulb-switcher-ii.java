@@ -6,6 +6,6 @@ class Solution {
         if (n == 2 || presses == 1) return 4;
         if (presses == 2) return 7;
         if (presses > 2) return 8;
-        return n + 1;
+        return 0;
     }
 }
