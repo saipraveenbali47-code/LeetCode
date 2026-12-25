@@ -265,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0389-find-the-difference) |
+| [0672-bulb-switcher-ii](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/saipraveenbali47-code/LeetCode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/saipraveenbali47-code/LeetCode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/saipraveenbali47-code/LeetCode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
@@ -308,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0877-stone-game) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/saipraveenbali47-code/LeetCode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -674,4 +676,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0319-bulb-switcher) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/saipraveenbali47-code/LeetCode/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
